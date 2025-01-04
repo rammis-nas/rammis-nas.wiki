@@ -1,0 +1,1 @@
+Welcome to the rammis-nas wiki! 1. Discuss briefly the subject matter and unique features of Anthropology. 2.What are Inter and Intra Ethnic Conflict resolution mechanisms? (Take examples and discuss). 3. What is Indigenous Knowledge System and what make the Erosion of it? 4. Explain the concepts of Family, Kinship and Descent.![NASRU-MIKAIL-KABIRA](Nasrumikail.news.blog)
